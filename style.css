@@ -1,0 +1,40 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f1f5f6;color:#142f43;font:16px/1.5 system-ui,sans-serif}
+header,.tools,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{background:#112e43;color:white;padding:18px 6%}
+header strong{letter-spacing:3px;margin-right:auto}
+main{width:min(94%,1000px);margin:5vh auto}
+button,input{font:inherit;border:1px solid #cad6dc;border-radius:7px;padding:10px 14px;color:inherit;background:white}
+button{cursor:pointer;color:#173c50;font-size:14px;font-weight:600}
+button:hover{border-color:#008375}
+.primary,[aria-pressed=true]{background:#056d63;color:white;border-color:#056d63}
+.panel{background:white;border:1px solid #d7e1e4;border-radius:14px;padding:clamp(18px,4vw,44px)}
+#login,details{max-width:440px;margin:9vh auto}
+details{margin:40px 0}
+summary{cursor:pointer}
+small,.card strong{color:#056d63;font-weight:750;letter-spacing:1px}
+h1{letter-spacing:-.04em;margin:6px 0 18px;line-height:1.2}
+h2{font-size:20px;margin:24px 0 12px}
+p{color:#52697a}
+label{display:block;font-size:14px;font-weight:600}
+input{display:block;width:100%;min-width:0;margin:6px 0 16px;font-size:16px;font-weight:400}
+[readonly]{background:#eff5f5}
+[role=alert]{color:#973b21}
+.cards,#metadata,.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:24px}
+.card{text-align:left;max-width:400px;font-size:16px;font-weight:400;border-top:4px solid #058177}
+.tools{justify-content:space-between;margin-bottom:18px}
+.row{grid-template-columns:1.5fr 1fr 1fr;margin:0;padding:10px;border-top:1px solid #acbec8;font-size:14px;overflow-wrap:anywhere}
+footer{margin-top:36px;border-top:2px solid;padding-top:12px;font-weight:bold;font-size:13px}
+.paper{display:none}
+@page{size:A4 portrait;margin:16mm}
+@media print{
+.web,#metadata input{display:none!important}
+body,main,article.panel{margin:0;padding:0;background:white;color:black;width:100%;border:none;font-size:10pt}
+h1{font-size:20pt}
+h2{font-size:13pt;border-bottom:1px solid;break-after:avoid}
+#metadata{grid-template-columns:repeat(2,1fr);gap:0;border:1px solid}
+label{border:.5pt solid;padding:6pt;font-size:9pt;overflow-wrap:anywhere}
+.paper{display:block;font-weight:400;font-size:11pt}
+.row,footer,#metadata{break-inside:avoid}
+.row{font-size:10pt}
+}
